@@ -1,0 +1,29 @@
+==============================================
+ AUTONOMOUS DRONE BORDER PATROL
+ ENHANCED MISSION REPORT (Python v2)
+ Generated: 2026-05-10 15:00:43
+==============================================
+
+IMPROVEMENTS APPLIED
+  [5] Multi-drone   : 2 drones, coordinated sectors
+  [6] Thermal IR    : FLIR-style false colour camera
+  [7] Kalman track  : Person tracking with velocity
+  [8] Wind model    : AR(1) gust + orographic + bursts
+
+MISSION PARAMETERS
+  Drones deployed   : 2 (Drone A + Drone B)
+  Patrol AGL alt    : 30 m
+  Simulation time   : 80 s
+  Camera FPS        : 10
+  Total frames      : 80
+  Wind gust std     : 1.2 m/s²
+  Min drone sep     : 159.5 m  (SAFE)
+
+DETECTION RESULTS
+  Total tracked     : 118
+  Alert frames      : 68 / 80 (85.0%)
+  Unique tracks     : 75
+  Detection modes   : Thermal IR + GT-fallback
+
+STATUS: INTRUSION DETECTED
+==============================================
